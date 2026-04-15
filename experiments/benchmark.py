@@ -35,7 +35,8 @@ TEST_QUERIES = [
 class Benchmark:
     def __init__(self, db_path: str = ".benchmark.db"):
         self.db_path = db_path
-        self.config = DistillerConfig()
+        # Disable LLM distillation for fast local benchmarking
+        self.config = DistillerConfig(provider="off")
         self.embedder = Embedder()
         self.storage = DuckDBStorage(db_path, embedder=self.embedder)
         self.parser = AstIndexParser()
