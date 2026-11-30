@@ -27,7 +27,7 @@ classifiers = [
 dependencies = [
     "duckdb",
     "numpy",
-    "litellm==1.110.2",
+    "litellm==1.111.0",
     "onnxruntime",
     "tokenizers",
     "pydantic",
